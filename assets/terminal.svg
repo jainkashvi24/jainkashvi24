@@ -1,42 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="560" viewBox="0 0 380 560">
   <style>
-    text { font-family: 'Courier New', monospace; font-size: 17px; }
-    .g { fill: #7ee787 } .w { fill: #e6edf3 } .r { fill: #ff7b72 }
-    .b { fill: #a5d6ff } .y { fill: #ffa657 } .d { fill: #8b949e }
-    .l { opacity: 0; animation: show 0.01s forwards; }
-    .l1 { animation-delay: 0.5s } .l2 { animation-delay: 1.5s }
-    .l3 { animation-delay: 2.3s } .l4 { animation-delay: 3.1s }
-    .l5 { animation-delay: 3.9s } .l6 { animation-delay: 4.7s }
-    .l7 { animation-delay: 5.6s }
-    @keyframes show { to { opacity: 1 } }
-    .cur { animation: blink 1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0 } }
+    text { font-family: 'Courier New', monospace; font-size: 14px; fill: #222; }
+    .c { text-anchor: middle }
+    .r { text-anchor: end }
+    .b { font-weight: bold }
+    .big { font-size: 22px; font-weight: bold; letter-spacing: 3px }
+    .s { font-size: 11px; fill: #777 }
+    .row { opacity: 0; animation: in 0.4s forwards }
+    .r1 { animation-delay: .3s } .r2 { animation-delay: .6s } .r3 { animation-delay: .9s }
+    .r4 { animation-delay: 1.2s } .r5 { animation-delay: 1.5s } .r6 { animation-delay: 1.8s }
+    @keyframes in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
   </style>
 
-  
-  <rect width="800" height="340" rx="12" fill="#0d1117" />
-  <rect width="800" height="38" rx="12" fill="#161b22" />
-  <rect y="26" width="800" height="12" fill="#161b22" />
-  <circle cx="24" cy="19" r="6" fill="#ff5f56" />
-  <circle cx="46" cy="19" r="6" fill="#ffbd2e" />
-  <circle cx="68" cy="19" r="6" fill="#27c93f" />
-  <text x="320" y="24" class="d" style="font-size:13px">kashvi@portfolio — zsh</text>
+  <!-- paper with zigzag bottom -->
+  <path fill="#fdfbf5" stroke="#ddd" d="M0 0 H380 V540
+    l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14
+    l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14
+    l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14
+    l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 l-10 14 l-10 -14 Z"/>
 
-  
-  <g class="l l1"><text x="24" y="75"><tspan class="g">➜</tspan> <tspan class="b">~</tspan> <tspan class="w">whoami</tspan></text></g>
-  <g class="l l2"><text x="24" y="102" class="y">Kashvi Jain — Java Full Stack Developer</text></g>
+  <text x="190" y="50" class="c big">YOUR NAME</text>
+  <text x="190" y="72" class="c s">FULL STACK DEVELOPER · INDORE, IN</text>
+  <text x="190" y="100" class="c s">────────────────────────────────</text>
 
-  <g class="l l3"><text x="24" y="140"><tspan class="g">➜</tspan> <tspan class="b">~</tspan> <tspan class="w">cat skills.json</tspan></text></g>
-  <g class="l l4">
-    <text x="24" y="167"><tspan class="w">{ </tspan><tspan class="r">"langs"</tspan><tspan class="w">: [</tspan><tspan class="y">"Java"</tspan><tspan class="w">, </tspan><tspan class="y">"JavaScript"</tspan><tspan class="w">, </tspan><tspan class="y">"SQL"</tspan><tspan class="w">, </tspan><tspan class="y">"C"</tspan><tspan class="w">],</tspan></text>
-    <text x="24" y="190"><tspan class="w">  </tspan><tspan class="r">"tools"</tspan><tspan class="w">: [</tspan><tspan class="y">"Spring Boot"</tspan><tspan class="w">, </tspan><tspan class="y">"MySQL"</tspan><tspan class="w">, </tspan><tspan class="y">"Docker"</tspan><tspan class="w">, </tspan><tspan class="y">"Git"</tspan><tspan class="w">] }</tspan></text>
+  <g class="row r1">
+    <text x="30" y="125" class="s">ORDER #0001</text>
+    <text x="350" y="125" class="s r">TABLE: LATE NIGHT</text>
   </g>
 
-  <g class="l l5"><text x="24" y="228"><tspan class="g">➜</tspan> <tspan class="b">~</tspan> <tspan class="w">cat status.txt</tspan></text></g>
-  <g class="l l6"><text x="24" y="255" class="d">Building: Java &amp; Spring Boot Apps 🚀 | Open to collab ✅</text></g>
+  <text x="30" y="155" class="b">ITEM</text>
+  <text x="350" y="155" class="b r">QTY</text>
+  <text x="190" y="170" class="c s">- - - - - - - - - - - - - - - - - - -</text>
 
-  <g class="l l7">
-    <text x="24" y="300"><tspan class="g">➜</tspan> <tspan class="b">~</tspan> <tspan class="w">_</tspan></text>
-    <rect class="cur" x="82" y="286" width="10" height="18" fill="#e6edf3" />
+  <g class="row r2"><text x="30" y="198">Cups of chai</text><text x="350" y="198" class="r">∞</text></g>
+  <g class="row r3"><text x="30" y="226">Bugs created</text><text x="350" y="226" class="r">404</text></g>
+  <g class="row r4"><text x="30" y="254">Bugs fixed</text><text x="350" y="254" class="r">403</text></g>
+  <g class="row r5"><text x="30" y="282">Stack Overflow tabs</text><text x="350" y="282" class="r">27</text></g>
+  <g class="row r6"><text x="30" y="310">Projects shipped</text><text x="350" y="310" class="r">3</text></g>
+
+  <text x="190" y="340" class="c s">- - - - - - - - - - - - - - - - - - -</text>
+  <text x="30" y="368" class="b">TOTAL EXPERIENCE</text>
+  <text x="350" y="368" class="b r">1 YR+</text>
+  <text x="30" y="392" class="s">PAID WITH: curiosity &amp; consistency</text>
+
+  <text x="190" y="425" class="c s">────────────────────────────────</text>
+  <text x="190" y="448" class="c">★ OPEN TO WORK ★</text>
+  <text x="190" y="468" class="c s">you@example.com</text>
+
+  <!-- barcode -->
+  <g fill="#222">
+    <rect x="80" y="485" width="3" height="34"/><rect x="87" y="485" width="1.5" height="34"/>
+    <rect x="92" y="485" width="4" height="34"/><rect x="100" y="485" width="1.5" height="34"/>
+    <rect x="105" y="485" width="3" height="34"/><rect x="112" y="485" width="5" height="34"/>
+    <rect x="121" y="485" width="1.5" height="34"/><rect x="126" y="485" width="3" height="34"/>
+    <rect x="133" y="485" width="4" height="34"/><rect x="141" y="485" width="1.5" height="34"/>
+    <rect x="146" y="485" width="3" height="34"/><rect x="153" y="485" width="5" height="34"/>
+    <rect x="162" y="485" width="1.5" height="34"/><rect x="167" y="485" width="4" height="34"/>
+    <rect x="175" y="485" width="3" height="34"/><rect x="182" y="485" width="1.5" height="34"/>
+    <rect x="187" y="485" width="5" height="34"/><rect x="196" y="485" width="3" height="34"/>
+    <rect x="203" y="485" width="1.5" height="34"/><rect x="208" y="485" width="4" height="34"/>
+    <rect x="216" y="485" width="3" height="34"/><rect x="223" y="485" width="5" height="34"/>
+    <rect x="232" y="485" width="1.5" height="34"/><rect x="237" y="485" width="3" height="34"/>
+    <rect x="244" y="485" width="4" height="34"/><rect x="252" y="485" width="1.5" height="34"/>
+    <rect x="257" y="485" width="3" height="34"/><rect x="264" y="485" width="5" height="34"/>
+    <rect x="273" y="485" width="3" height="34"/><rect x="280" y="485" width="1.5" height="34"/>
+    <rect x="285" y="485" width="4" height="34"/><rect x="293" y="485" width="3" height="34"/>
   </g>
+  <text x="190" y="534" class="c s">THANK YOU · PLEASE FORK AGAIN</text>
 </svg>
